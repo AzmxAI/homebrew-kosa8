@@ -6,15 +6,15 @@ class Kosa8 < Formula
   desc "Zero Trust cybersecurity infrastructure for AI agents"
   homepage "https://kosa8.com"
   license :cannot_represent
-  version "0.34.0"
+  version "0.35.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/AzmxAI/kosa8-releases/releases/download/v#{version}/kosa8_#{version}_darwin_arm64.zip"
-      sha256 "7b45ed949688304de2753ec238889e7b468716fb351406f6cf17b00bb54826ab"
+      sha256 "618a56d6e72a9b61d1a338d680e39867881cd4075b34c955321731f64075a603"
     else
       url "https://github.com/AzmxAI/kosa8-releases/releases/download/v#{version}/kosa8_#{version}_darwin_amd64.zip"
-      sha256 "eed4b76a4f307e89d149b9726be52e1a799e2dc2c6064e3054ce569ef92e33c7"
+      sha256 "1636d99737ae9a37c643595837ffb477bfb5dbfad4f88b4bfbfd60751d4a9725"
     end
   end
 
