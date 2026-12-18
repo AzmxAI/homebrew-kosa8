@@ -1,5 +1,5 @@
 {
-  "version": "0.42.0",
+  "version": "0.43.0",
   "description": "Zero Trust cybersecurity infrastructure for AI agents",
   "homepage": "https://kosa8.com",
   "license": {
@@ -12,12 +12,12 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/AzmxAI/kosa8-releases/releases/download/v0.42.0/kosa8_0.42.0_windows_amd64.zip",
-      "hash": "198561b718b7cf5a588ffffd1dbba7bf493c61a878d756df6cd0f4c58b462192"
+      "url": "https://github.com/AzmxAI/kosa8-releases/releases/download/v0.43.0/kosa8_0.43.0_windows_amd64.zip",
+      "hash": "01c40694efd7cde97fb83c93c8b675fc36b6770e8b8e29b294eb3cf83b4c0a7b"
     },
     "arm64": {
-      "url": "https://github.com/AzmxAI/kosa8-releases/releases/download/v0.42.0/kosa8_0.42.0_windows_arm64.zip",
-      "hash": "88af55ba3be7550dbb2c29ec14450aa5f823af1ef0c4df45f89d0d08450b6963"
+      "url": "https://github.com/AzmxAI/kosa8-releases/releases/download/v0.43.0/kosa8_0.43.0_windows_arm64.zip",
+      "hash": "22c58382989766f68bddb76bd2defc241d97e0acf63f5c8eca3bfb7d740a0e7b"
     }
   },
   "bin": [
