@@ -1,5 +1,5 @@
 {
-  "version": "0.55.0",
+  "version": "0.56.0",
   "description": "Post-quantum cybersecurity infrastructure for AI agents",
   "homepage": "https://kosa8.com",
   "license": {
@@ -12,12 +12,12 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/AzmxAI/kosa8-releases/releases/download/v0.55.0/kosa8_0.55.0_windows_amd64.zip",
-      "hash": "7536ccbd6369994eb0ed30de05285e0388dc07d4c74f2a132f50216ad1c6b74c"
+      "url": "https://github.com/AzmxAI/kosa8-releases/releases/download/v0.56.0/kosa8_0.56.0_windows_amd64.zip",
+      "hash": "1f2b6ea76d2189fe9c45d6c247911dddaa3eef4aaf7facfb179bef4c5167e7b3"
     },
     "arm64": {
-      "url": "https://github.com/AzmxAI/kosa8-releases/releases/download/v0.55.0/kosa8_0.55.0_windows_arm64.zip",
-      "hash": "da5361e6627197865b69992fefd34adeef23f3927cb718fbae2170ffd285c5e1"
+      "url": "https://github.com/AzmxAI/kosa8-releases/releases/download/v0.56.0/kosa8_0.56.0_windows_arm64.zip",
+      "hash": "1b7d252aa1afdb34d640dc0046b458e51cb2002b97887d321339ee771b804406"
     }
   },
   "bin": [
